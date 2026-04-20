@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LiquidAudio</string>
+    <string name="title_activity_main">LiquidAudio</string>
+    <string name="package_name">com.liquidaudio.app</string>
+    <string name="custom_url_scheme">com.liquidaudio.app</string>
+</resources>

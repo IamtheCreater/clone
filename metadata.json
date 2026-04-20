@@ -1,0 +1,5 @@
+{
+  "name": "Liquid Audio",
+  "description": "A glassmorphism music player with custom EQ, playback speed, and background playback support.",
+  "requestFramePermissions": []
+}
